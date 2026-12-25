@@ -1,16 +1,24 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**YukimoriSuzune/YukimoriSuzune** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 🌸 雪森鈴音
 
-Here are some ideas to get you started:
+### Yukimori Suzune
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+鈴蘭の鈴が鳴る、小さな森の入口で。
+
+</div>
+
+---
+
+🦌 antlers · 🔔 lily of the valley · 🌿 quiet building
+
+AIと一緒に、小さな道具や実験を作っています。
+
+- 🔭 Exploring AI agents & automation
+- 🌱 Learning in public, one small project at a time
+
+<div align="center">
+
+*雪の森に、鈴の音。*
+
+</div>
